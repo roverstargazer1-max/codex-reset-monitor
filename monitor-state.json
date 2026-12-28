@@ -4,6 +4,6 @@
   "failure_alert_sent": false,
   "initialized": true,
   "last_heartbeat_at": "2026-12-27T20:07:33.749977Z",
-  "last_observed_reset_at": "2026-12-26T22:33:59.000Z",
+  "last_observed_reset_at": "2026-12-28T00:02:32.000Z",
   "schema_version": 2
 }
